@@ -12,7 +12,7 @@ public class BankApp {
 		}
 		String url="jdbc:mysql://localhost:3306/bank_db";
 		String userName="root";
-		String password="tiger";
+		String password="XXXX";
 		Scanner input=new Scanner(System.in);
 		try {
 			Connection con=DriverManager.getConnection(url,userName,password);
@@ -132,3 +132,4 @@ public class BankApp {
 		System.out.println("\nThankYou for using Bank Management System");
 	}
 }
+
